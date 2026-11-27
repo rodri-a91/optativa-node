@@ -2,10 +2,10 @@ const express = require('express')
 
 const app = express()
 
-const { infoCursos } = require('./cursos.js')
+const { infoCursos } = require('./Datos/cursos.js')
 
-const routerProgramacion = express.Router()
-const routerMatematicas = express.Router()
+const routerProgramacion = require('./Routers/programacion.js')
+const routerMatematicas = require('./Routers/matematicas.js')
 
 app.use('/api/cursos/programacion', routerProgramacion)
 app.use('/api/cursos/matematicas', routerMatematicas)

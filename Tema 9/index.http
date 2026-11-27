@@ -1,0 +1,25 @@
+###
+POST http://localhost:3000/api/cursos/programacion
+Content-Type: application/json
+
+{
+                
+    "id": 11,
+    "titulo": "Aprende C++",
+    "lenguaje": "c++",
+    "vistas": 15544,
+    "nivel": "básico"
+            
+}
+
+###
+PUT http://localhost:3000/api/cursos/programacion/2
+Content-Type: application/json
+
+{
+    "id": 2,
+    "titulo": "Python intermedio con proyectos",
+    "lenguaje": "python",
+    "vistas": 99999,
+    "nivel": "Avanzado"
+}
