@@ -1,4 +1,7 @@
 ###
+GET http://localhost:3000/api/cursos/programacion
+
+###
 POST http://localhost:3000/api/cursos/programacion
 Content-Type: application/json
 
@@ -23,3 +26,16 @@ Content-Type: application/json
     "vistas": 99999,
     "nivel": "Avanzado"
 }
+
+###
+PATCH http://localhost:3000/api/cursos/programacion/1
+Content-Type: application/json
+
+{
+    "id": 1,
+    "titulo": "Python avanzado",
+    "nivel": "Avanzado"
+}
+
+###
+DELETE http://localhost:3000/api/cursos/programacion/155
