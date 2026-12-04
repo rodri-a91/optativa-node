@@ -1,0 +1,21 @@
+###
+GET http://localhost:3000/api/cursos/
+
+###
+GET http://localhost:3000/api/cursos/categoria/programacion 
+
+###
+GET http://localhost:3000/api/cursos/nivel/basico
+
+###
+POST http://localhost:3000/api/cursos
+Content-Type: application/json
+
+{
+    "id": 15,
+    "categoria": "programacion",
+    "titulo": "Aprende con Arturo",
+    "lenguaje_tema": "python",
+    "vistas": 0,
+    "nivel": "basico"
+}
